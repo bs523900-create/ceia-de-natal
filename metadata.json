@@ -1,0 +1,6 @@
+{
+  "name": "Ceia Farta, Bolso Leve",
+  "description": "Landing page de vendas para e-book de 50 receitas de Natal fáceis e econômicas",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
